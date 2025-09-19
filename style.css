@@ -1,0 +1,97 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* 1. Sayfa */
+.page1 {
+  background: url('ahlar köprüsü.png') no-repeat center center/cover;
+  position: relative;
+}
+
+.page1 .overlay {
+  background: rgba(255, 255, 255, 0.6);
+  padding: 50px;
+  border-radius: 10px;
+}
+
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  font-style: italic;
+  font-weight: bold;
+  color: black;
+}
+
+.title span {
+  color: black;
+}
+
+.subtitle {
+  font-size: 20px;
+  font-style: italic;
+  margin-top: 20px;
+}
+
+.scroll-text {
+  margin-top: 15px;
+  font-style: italic;
+}
+
+/* 2. Sayfa */
+.page2 {
+  background-color: #e6f5e6;
+  padding: 40px;
+}
+
+.map-btn {
+  background-color: green;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+#countdown {
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* 3. Sayfa */
+.page3 {
+  background: url('İSTEME.jpg') no-repeat center center/cover;
+  padding: 50px;
+}
+
+.form-container {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+input, button {
+  margin: 10px 0;
+  padding: 10px;
+  width: 100%;
+  max-width: 300px;
+}
+
+.submit-btn {
+  background-color: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}

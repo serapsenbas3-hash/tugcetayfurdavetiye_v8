@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tuğçe & Tayfur</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 1. Sayfa -->
+  <section class="page page1">
+    <div class="overlay">
+      <h1 class="title">Tuğçe <span>&</span> Tayfur</h1>
+      <p class="subtitle">Bir ömür boyu sürecek mutluluğumuza ilk adımı atarken siz değerli dostlarımızı aramızda görmekten onur duyarız.</p>
+      <p class="scroll-text">Detaylar için aşağı kaydırınız..</p>
+    </div>
+  </section>
+
+  <!-- 2. Sayfa -->
+  <section class="page page2">
+    <h2>Düğün Bilgileri</h2>
+    <p><strong>Adres:</strong> Ezo Davet, 33, Denizköşkler, Dr. Sadık Ahmet Cd., 34315 Avcılar/İstanbul</p>
+    <p><strong>Tarih:</strong> 4 Ekim 2025 Cumartesi</p>
+    <p><strong>Saat:</strong> 19:00</p>
+    <p><strong>Nikah:</strong> 19:15</p>
+    <a href="https://maps.google.com/?q=Ezo+Davet+Avcılar" target="_blank" class="btn map-btn">Yol Tarifi</a>
+    <div id="countdown"></div>
+  </section>
+
+  <!-- 3. Sayfa -->
+  <section class="page page3">
+    <div class="form-container">
+      <h2>Katılım Bildirimi</h2>
+      <form action="https://formspree.io/f/mzzpkkdv" method="POST">
+        <label for="name">Adınız Soyadınız:</label>
+        <input type="text" name="name" required>
+        <label for="count">Katılımcı Sayısı:</label>
+        <input type="number" name="count" min="1" required>
+        <button type="submit" class="btn submit-btn">Gönder</button>
+      </form>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
